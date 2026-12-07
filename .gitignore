@@ -1,0 +1,27 @@
+# Gradle & build outputs
+.gradle/
+build/
+*/build/
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# IDE & local config
+.idea/
+.kotlin/
+*.iml
+local.properties
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+
+# Heap dumps & logs
+*.hprof
+*.log
+.DS_Store
+Thumbs.db
